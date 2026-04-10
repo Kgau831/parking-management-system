@@ -1,0 +1,5 @@
+[
+      {"name": "Gateway", "capacity": 250, "pricing_strategy": "Flat Rate: R15"},
+    {"name": "Pavilion", "capacity": 180, "pricing_strategy": "Hourly Rate: R10"},
+    {"name": "La Lucia", "capacity": 150, "pricing_strategy": "Capped Hourly Rate: R12 and capped at R60"}
+]
